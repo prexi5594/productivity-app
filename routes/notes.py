@@ -1,5 +1,5 @@
 from flask import Blueprint, request
-from app import db
+from extensions import db
 from models.note import Note
 from flask_jwt_extended import jwt_required, get_jwt_identity
 
